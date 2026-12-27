@@ -1,0 +1,6 @@
+models/
+scene_towel/
+out/
+dataset_towel_fold/
+__pycache__/
+.DS_Store
